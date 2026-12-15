@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recipe Database</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <h1>Dish Discover</h1>
+
+    <p>Your personal cook book!</p>
+    <p>Discover new meals and save your favorite recipes.</p>
+
+    <div class="area">
+        <a href="/recipes">My Recipes</a>
+        <a href="/recipes/add">Add a Recipe</a>
+    </div>
+
+    <h2>Discover Recipes</h2>
+
+    <form action="/recipes/search" method="GET">
+        <label for="query">Search for a recipe:</label>
+        <input type="text" id="query" name="query" required>
+        <button type="submit">Search</button>
+    </form>
+</body>
+</html>

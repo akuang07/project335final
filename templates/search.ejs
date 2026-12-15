@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Recipes</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <h1>Discover Recipes</h1>
+
+    <form action="/recipes/search" method="GET">
+        <label for="query">Search for a recipe:</label>
+        <input type="text" id="query" name="query" value="<%= query %>" required>
+        <button type="submit">Search</button>
+    </form>
+
+    <% if (meals.length === 0) { %>
+        <p>No recipes found. Try another search.</p>
+    <% } %>
+
+    <% meals.forEach(meal => { %>
+        <div class="recipe">
+            <h2><%= meal.strMeal %></h2>
+
+            <img src="<%= meal.strMealThumb %>" alt="<%= meal.strMeal %>" width="250">
+
+            <p>Category: <%= meal.strCategory %></p>
+            <p>Area: <%= meal.strArea %></p>
+
+            <h3>Instructions</h3>
+            <p><%= meal.strInstructions %></p>
+
+            <form action="/recipes/save" method="POST">
+                <input type="hidden" name="mealid" value="<%= meal.idMeal %>">
+                <button type="submit">Save Recipe</button>
+            </form>
+        </div>
+    <% }); %>
+    <a href="/">Back to Home</a>
+</body>
+</html>

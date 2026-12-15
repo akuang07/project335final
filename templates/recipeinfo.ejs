@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title><%= recipe.name %></title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <h1><%= recipe.name %></h1>
+
+    <p>Category: <%= recipe.category %></p>
+    
+    <% if (recipe.time) { %>
+        <p>Cooking Time: <%= recipe.time %> minutes</p>
+    <% } %>
+    
+    <% if (recipe.servings) { %>
+        <p>Servings: <%= recipe.servings %></p>
+    <% } %>
+
+    <h2>Ingredients</h2>
+
+    <ul>
+        <% recipe.ingredients.forEach(ingredient => { %>
+            <li><%= ingredient %></li>
+        <% }); %>
+    </ul>
+
+    <h2>Instructions</h2>
+
+    <p><%= recipe.instructions %></p>
+
+    <p>Date Added: <%= recipe.added.toLocaleDateString() %></p>
+
+    <form action="/recipes/<%= recipe._id %>/delete" method="POST">
+        <button type="submit">Delete Recipe</button>
+    </form>
+
+    <a href="/recipes">Back to Recipes</a>
+</body>
+</html>

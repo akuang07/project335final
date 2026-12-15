@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap');
+
+body {
+    background-color: rgb(190, 236, 190);
+    color: black;
+    font-family: 'Edu VIC WA NT Hand';
+    font-size: 16px;
+    margin: 30px;
+}
+
+h1 {
+    color: rgb(98, 162, 98);
+    font-size: 32px;
+}
+
+h2 {
+    color: #1a4f2f;
+    font-size: 24px;
+}
+
+h3 {
+    color: rgb(98, 162, 98);
+}
+
+a {
+    color: rgb(98, 162, 98);
+    margin-right: 15px;
+}
+
+input, textarea, select {
+    display: block;
+    margin: 8px 0 18px;
+    padding: 10px;
+    width: 300px;
+    max-width: 90%;
+    font-family: 'Edu VIC WA NT Hand';
+    font-size: 15px;
+}
+
+button {
+    background-color: rgb(98, 162, 98);
+    color: white;
+    font-size: 15px;
+    font-family: 'Edu VIC WA NT Hand';
+    padding: 10px 18px;
+}
+
+.recipe {
+    background-color: rgb(190, 236, 190);
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.recipe img {
+    max-width: 100%;
+}
+
+.area {
+    margin: 25px 0;
+}
